@@ -20,7 +20,7 @@
 <!-- ISSUE_INDEX_START -->
 ## Issue Index
 
-업데이트: 2026-12-07 13:51:51 (KST) / 총 13개
+업데이트: 2026-12-07 13:52:04 (KST) / 총 13개
 
 [Flutter (4)](#flutter-4) · [Git (4)](#git-4) · [Windows (3)](#windows-3) · [Android (2)](#android-2) · [Next.js (1)](#nextjs-1) · [WSL/Linux (1)](#wsllinux-1)
 
