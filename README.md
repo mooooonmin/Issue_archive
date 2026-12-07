@@ -20,9 +20,9 @@
 <!-- ISSUE_INDEX_START -->
 ## Issue Index
 
-업데이트: 2026-11-21 18:23:17 (KST) / 총 10개
+업데이트: 2026-12-07 13:51:51 (KST) / 총 13개
 
-[Flutter (4)](#flutter-4) · [Android (2)](#android-2) · [Git (2)](#git-2) · [Windows (2)](#windows-2) · [Next.js (1)](#nextjs-1) · [WSL/Linux (1)](#wsllinux-1)
+[Flutter (4)](#flutter-4) · [Git (4)](#git-4) · [Windows (3)](#windows-3) · [Android (2)](#android-2) · [Next.js (1)](#nextjs-1) · [WSL/Linux (1)](#wsllinux-1)
 
 ### Flutter (4)
 
@@ -33,26 +33,29 @@
 - [#5](https://github.com/mooooonmin/Issue_archive/issues/5) [Flutter] flutter_native_splash로 스플래시 화면 만들기
 - [#4](https://github.com/mooooonmin/Issue_archive/issues/4) [Flutter] flutter_launcher_icons로 앱 아이콘 생성
 
+### Git (4)
+
+[이슈 목록에서 보기](https://github.com/mooooonmin/Issue_archive/issues?q=is%3Aissue%20label%3A%22Git%22)
+
+- [#15](https://github.com/mooooonmin/Issue_archive/issues/15) [Git] Obsidian GitHub Sync 병합 충돌 "deleted by us" 해결
+- [#14](https://github.com/mooooonmin/Issue_archive/issues/14) [Git] 개인 저장소를 GitHub 조직으로 옮기기 (gh api transfer)
+- [#12](https://github.com/mooooonmin/Issue_archive/issues/12) [Git] gh repo sync로 포크를 원본 최신 상태로 맞추기
+- [#2](https://github.com/mooooonmin/Issue_archive/issues/2) [Git] user.name·user.email 설정 (로컬·전역)
+
+### Windows (3)
+
+[이슈 목록에서 보기](https://github.com/mooooonmin/Issue_archive/issues?q=is%3Aissue%20label%3A%22Windows%22)
+
+- [#16](https://github.com/mooooonmin/Issue_archive/issues/16) [Windows] PowerShell foreach 결과를 파이프로 넘길 때 "빈 파이프 요소" 오류
+- [#9](https://github.com/mooooonmin/Issue_archive/issues/9) [Windows] 포트 쓰는 프로세스 찾아 종료 (netstat·taskkill)
+- [#7](https://github.com/mooooonmin/Issue_archive/issues/7) [Windows] 관리자 권한 CMD로 파일·폴더 강제 삭제
+
 ### Android (2)
 
 [이슈 목록에서 보기](https://github.com/mooooonmin/Issue_archive/issues?q=is%3Aissue%20label%3A%22Android%22)
 
 - [#8](https://github.com/mooooonmin/Issue_archive/issues/8) [Flutter] 버전 올리고 릴리즈 빌드(AAB·APK) 만들기
 - [#6](https://github.com/mooooonmin/Issue_archive/issues/6) [Android] keytool로 릴리즈 키스토어 생성
-
-### Git (2)
-
-[이슈 목록에서 보기](https://github.com/mooooonmin/Issue_archive/issues?q=is%3Aissue%20label%3A%22Git%22)
-
-- [#12](https://github.com/mooooonmin/Issue_archive/issues/12) [Git] gh repo sync로 포크를 원본 최신 상태로 맞추기
-- [#2](https://github.com/mooooonmin/Issue_archive/issues/2) [Git] user.name·user.email 설정 (로컬·전역)
-
-### Windows (2)
-
-[이슈 목록에서 보기](https://github.com/mooooonmin/Issue_archive/issues?q=is%3Aissue%20label%3A%22Windows%22)
-
-- [#9](https://github.com/mooooonmin/Issue_archive/issues/9) [Windows] 포트 쓰는 프로세스 찾아 종료 (netstat·taskkill)
-- [#7](https://github.com/mooooonmin/Issue_archive/issues/7) [Windows] 관리자 권한 CMD로 파일·폴더 강제 삭제
 
 ### Next.js (1)
 
